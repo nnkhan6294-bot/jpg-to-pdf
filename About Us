@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - NNK PDF Tools</title>
+<meta name="description" content="Learn about NNK PDF Tools and its mission to provide free online PDF conversion tools.">
+<style>
+body{font-family:Arial,sans-serif;background:#f4f7fc;color:#172033;margin:0;padding:20px;line-height:1.8}
+main{max-width:800px;margin:30px auto;background:white;padding:25px;border-radius:14px}
+h1,h2{color:#2563eb}
+a{color:#2563eb}
+</style>
+</head>
+<body>
+<main>
+<h1>About Us</h1>
+<p>Welcome to NNK PDF Tools!</p>
+
+<p>NNK PDF Tools is a free online document conversion website designed to make everyday file conversion simple and convenient.</p>
+
+<h2>Our Services</h2>
+<p>We provide easy-to-use online tools, including:</p>
+<ul>
+<li>JPG to PDF Converter</li>
+<li>PDF to Word Converter</li>
+</ul>
+
+<h2>Our Mission</h2>
+<p>Our mission is to make useful document tools accessible to everyone through a simple, user-friendly website.</p>
+
+<h2>About the Founder</h2>
+<p>My name is Nasiruddin Khan, and I am the founder of NNK PDF Tools. I am based in India.</p>
+
+<p>I created this website to provide convenient and accessible online document conversion tools.</p>
+
+<h2>Contact Information</h2>
+<p>Email: <a href="mailto:nnkhan6294@gmail.com">nnkhan6294@gmail.com</a></p>
+<p>Country: India</p>
+
+<p>Thank you for visiting NNK PDF Tools!</p>
+<a href="index.html">Back to Home</a>
+</main>
+</body>
+</html>
