@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Privacy Policy - NNK PDF Tools</title>
+
+<meta name="description" content="Read the Privacy Policy of NNK PDF Tools to understand how we handle information, cookies and advertising.">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #263244;
+  line-height: 1.8;
+}
+
+.container {
+  max-width: 850px;
+  margin: 30px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0,0,0,.06);
+}
+
+h1 {
+  color: #2563eb;
+  text-align: center;
+}
+
+h2 {
+  color: #1e40af;
+  margin-top: 28px;
+}
+
+p, li {
+  font-size: 15px;
+}
+
+a {
+  color: #2563eb;
+}
+
+.home {
+  display: inline-block;
+  margin-top: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 30px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+@media(max-width:600px) {
+  .container {
+    padding: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Privacy Policy</h1>
+
+<p><strong>Last Updated:</strong> December 30, 2026</p>
+
+<p>
+Welcome to NNK PDF Tools. Your privacy is important to us.
+This Privacy Policy explains what information may be collected
+when you visit our website and how it may be used.
+</p>
+
+<h2>1. About NNK PDF Tools</h2>
+
+<p>
+NNK PDF Tools provides online document and image conversion
+tools, including JPG to PDF and PDF to Word conversion.
+Our goal is to make file conversion simple and convenient.
+</p>
+
+<h2>2. Information We Collect</h2>
+
+<p>
+We do not ask visitors to create an account to use our basic
+conversion tools. If you contact us by email, we may receive
+your email address and the information you choose to include
+in your message.
+</p>
+
+<p>
+Our hosting provider, advertising partners or other third-party
+services may collect technical information such as browser
+type, device information, IP address and website usage data,
+subject to their own privacy policies.
+</p>
+
+<h2>3. Uploaded Files</h2>
+
+<p>
+Our conversion tools are designed to process files directly
+in your browser. Files selected for conversion are processed
+on your device using browser-based technology.
+</p>
+
+<p>
+We do not intentionally upload your selected files to our
+own server through these browser-based conversion features.
+However, third-party services used on this website may
+operate separately.
+</p>
+
+<h2>4. Cookies</h2>
+
+<p>
+Our website or third-party services may use cookies and
+similar technologies to improve website functionality,
+measure traffic and display advertisements.
+</p>
+
+<p>
+You can manage or disable cookies through your browser
+settings. Some website features may not work as expected
+if cookies are disabled.
+</p>
+
+<h2>5. Google AdSense and Advertising</h2>
+
+<p>
+We may use Google AdSense to display advertisements on
+NNK PDF Tools.
+</p>
+
+<p>
+Google and its advertising partners may use cookies or
+similar technologies to show advertisements, measure
+advertising performance and provide relevant ads.
+</p>
+
+<p>
+For more information about how Google uses data, please visit:
+<a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">
+Google Advertising Policies
+</a>.
+</p>
+
+<h2>6. Third-Party Services</h2>
+
+<p>
+Our website may use third-party libraries, content delivery
+networks (CDNs), hosting services and advertising services.
+These providers may process information according to
+their own privacy policies.
+</p>
+
+<h2>7. Children's Privacy</h2>
+
+<p>
+Our website is not intentionally designed to collect
+personal information from children. If you believe a child
+has provided personal information to us, please contact us.
+</p>
+
+<h2>8. Data Security</h2>
+
+<p>
+We take reasonable steps to maintain a safe and reliable
+website. However, no method of internet transmission or
+electronic storage can be guaranteed to be completely secure.
+</p>
+
+<h2>9. Changes to This Privacy Policy</h2>
+
+<p>
+We may update this Privacy Policy from time to time.
+Any changes will be published on this page with an updated
+revision date.
+</p>
+
+<h2>10. Contact Us</h2>
+
+<p>
+If you have any questions about this Privacy Policy,
+please contact us:
+</p>
+
+<p>
+<strong>Website:</strong> NNK PDF Tools<br>
+<strong>Founder:</strong> Nasiruddin Khan<br>
+<strong>Country:</strong> India<br>
+<strong>Email:</strong>
+<a href="mailto:nnkhan6294@gmail.com">
+nnkhan6294@gmail.com
+</a>
+</p>
+
+<a class="home" href="index.html">← Back to Home</a>
+
+<div class="footer">
+© 2026 NNK PDF Tools. All Rights Reserved.
+</div>
+
+</div>
+
+</body>
+</html>
