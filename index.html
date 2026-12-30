@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,10 +12,9 @@
 <meta name="author" content="NNK PDF Tools">
 <meta name="robots" content="index, follow">
 
-<!-- Google Search Console Verification -->
 <meta name="google-site-verification" content="Yx73SlDtBSh6LZ-YTDoXZyJVRvu-Si4B6Wh3iVrwcX4">
 
-<!-- Google AdSense - Auto Ads -->
+<!-- Google AdSense -->
 <script async
 src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8699758894187286"
 crossorigin="anonymous"></script>
@@ -194,18 +194,56 @@ input[type="file"] {
   line-height: 1.5;
 }
 
+/* Professional Footer */
+
 .footer {
   text-align: center;
   color: #64748b;
   font-size: 13px;
   line-height: 1.7;
-  padding: 15px 5px;
+  padding: 22px 15px;
+  margin-top: 25px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.05);
+}
+
+.footer-brand {
+  color: #2563eb;
+  font-size: 21px;
+  font-weight: bold;
+  margin: 0 0 5px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin: 18px 0;
+  padding: 14px 0;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
 }
 
 .footer a {
   color: #2563eb;
   text-decoration: none;
-  margin: 0 5px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.footer a:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+.footer .copyright {
+  color: #64748b;
+  font-size: 12px;
+  margin: 12px 0 0;
 }
 
 @media(max-width:480px) {
@@ -224,6 +262,10 @@ input[type="file"] {
   .converter h2 {
     font-size: 21px;
   }
+
+  .footer-links {
+    gap: 12px 15px;
+  }
 }
 </style>
 </head>
@@ -237,7 +279,7 @@ input[type="file"] {
     <p>Simple, Fast & Free Online PDF Converter</p>
   </div>
 
-  <!-- FIRST TOOL: JPG TO PDF -->
+  <!-- JPG TO PDF -->
 
   <section class="converter">
 
@@ -289,8 +331,7 @@ input[type="file"] {
 
   </section>
 
-
-  <!-- SECOND TOOL: PDF TO WORD -->
+  <!-- PDF TO WORD -->
 
   <section class="converter">
 
@@ -338,14 +379,39 @@ input[type="file"] {
 
   </section>
 
-  <div class="footer">
-    <p>© 2026 NNK PDF Tools. All Rights Reserved.</p>
-    <p>Free online document conversion tools.</p>
-    <a href="mailto:nnkhan6294@gmail.com">Contact</a>
-  </div>
+  <!-- WEBSITE FOOTER -->
+
+  <footer class="footer">
+
+    <p class="footer-brand">NNK PDF Tools</p>
+
+    <p>
+      Simple, Fast & Free Online Document Conversion Tools.
+    </p>
+
+    <div class="footer-links">
+
+      <a href="about.html">About Us</a>
+
+      <a href="contact.html">Contact Us</a>
+
+      <a href="privacy-policy.html">Privacy Policy</a>
+
+      <a href="terms.html">Terms & Conditions</a>
+
+    </div>
+
+    <p>
+      Thank you for visiting NNK PDF Tools.
+    </p>
+
+    <p class="copyright">
+      © 2026 NNK PDF Tools. All Rights Reserved.
+    </p>
+
+  </footer>
 
 </div>
-
 
 <!-- Required Libraries -->
 
@@ -354,7 +420,6 @@ input[type="file"] {
 <script src="https://unpkg.com/docx@8.5.0/build/index.umd.js"></script>
 
 <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
-
 
 <script>
 (function() {
@@ -387,7 +452,6 @@ input[type="file"] {
 
     setTimeout(() => URL.revokeObjectURL(url), 30000);
   }
-
 
   // IMAGE SELECTION
 
@@ -423,10 +487,11 @@ input[type="file"] {
     });
 
     $("nnkImageStatus").textContent =
-      files.length ? "Images selected. Ready to convert." : "Upload your images to get started.";
+      files.length
+      ? "Images selected. Ready to convert."
+      : "Upload your images to get started.";
 
   });
-
 
   // PDF FILE SELECTION
 
@@ -439,10 +504,11 @@ input[type="file"] {
       this.files[0] ? this.files[0].name : "No PDF selected";
 
     $("nnkWordStatus").textContent =
-      this.files[0] ? "PDF selected. Ready to convert." : "Upload your PDF to get started.";
+      this.files[0]
+      ? "PDF selected. Ready to convert."
+      : "Upload your PDF to get started.";
 
   });
-
 
   // JPG TO PDF CONVERSION
 
@@ -512,7 +578,6 @@ input[type="file"] {
 
   });
 
-
   // DOWNLOAD PDF
 
   $("nnkPdfDownload").addEventListener("click", function() {
@@ -522,7 +587,6 @@ input[type="file"] {
     }
 
   });
-
 
   // PDF TO WORD CONVERSION
 
@@ -618,7 +682,6 @@ input[type="file"] {
     }
 
   });
-
 
   // DOWNLOAD WORD
 
