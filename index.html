@@ -1,0 +1,381 @@
+
+<div id="nnk-pdf-app">
+<style>
+#nnk-pdf-app {
+  max-width:760px;
+  margin:25px auto;
+  font-family:Arial,sans-serif;
+  color:#172033;
+}
+#nnk-pdf-app * {box-sizing:border-box}
+#nnk-pdf-app .heading {
+  text-align:center;
+  margin-bottom:25px;
+}
+#nnk-pdf-app .heading h1 {
+  color:#2563eb;
+  font-size:30px;
+  margin:0 0 8px;
+}
+#nnk-pdf-app .heading p {
+  color:#64748b;
+  font-size:14px;
+}
+#nnk-pdf-app .converter {
+  background:#fff;
+  border:1px solid #e2e8f0;
+  border-radius:16px;
+  padding:22px;
+  margin-bottom:22px;
+  box-shadow:0 4px 15px rgba(0,0,0,.05);
+}
+#nnk-pdf-app .converter h2 {
+  text-align:center;
+  font-size:22px;
+  margin:5px 0 8px;
+}
+#nnk-pdf-app .description {
+  text-align:center;
+  font-size:14px;
+  color:#64748b;
+  line-height:1.6;
+  margin-bottom:20px;
+}
+#nnk-pdf-app .big-icon {
+  text-align:center;
+  font-size:43px;
+}
+#nnk-pdf-app .upload-area {
+  border:2px dashed #93b4e9;
+  border-radius:13px;
+  background:#f5f9ff;
+  min-height:180px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  padding:20px;
+  text-align:center;
+  gap:10px;
+}
+#nnk-pdf-app .upload-icon {
+  font-size:42px;
+}
+#nnk-pdf-app .upload-title {
+  font-size:17px;
+  font-weight:bold;
+  color:#1e3a8a;
+}
+#nnk-pdf-app .upload-area p {
+  font-size:12px;
+  color:#64748b;
+  margin:0;
+}
+#nnk-pdf-app .choose {
+  display:inline-block;
+  background:#2563eb;
+  color:white;
+  padding:12px 24px;
+  border-radius:8px;
+  font-size:14px;
+  font-weight:bold;
+  cursor:pointer;
+}
+#nnk-pdf-app input[type=file] {
+  display:none;
+}
+#nnk-pdf-app .file-name {
+  font-size:13px;
+  color:#334155;
+  overflow-wrap:anywhere;
+  margin-top:12px;
+  text-align:center;
+}
+#nnk-pdf-app .preview {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:10px;
+  margin-top:15px;
+}
+#nnk-pdf-app .preview img {
+  width:85px;
+  height:85px;
+  object-fit:cover;
+  border-radius:8px;
+  border:1px solid #ddd;
+}
+#nnk-pdf-app .action {
+  width:100%;
+  padding:14px;
+  border:0;
+  border-radius:9px;
+  margin-top:15px;
+  font-size:15px;
+  font-weight:bold;
+  cursor:pointer;
+}
+#nnk-pdf-app .convert {
+  background:#2563eb;
+  color:white;
+}
+#nnk-pdf-app .download {
+  background:#16a34a;
+  color:white;
+}
+#nnk-pdf-app button:disabled {
+  opacity:.5;
+  cursor:not-allowed;
+}
+#nnk-pdf-app .status {
+  text-align:center;
+  padding:11px;
+  background:#f1f5f9;
+  border-radius:8px;
+  font-size:13px;
+  margin-top:12px;
+  overflow-wrap:anywhere;
+}
+@media(max-width:480px) {
+  #nnk-pdf-app .converter {padding:16px}
+  #nnk-pdf-app .heading h1 {font-size:25px}
+}
+</style>
+
+<div class="heading">
+  <h1>NNK PDF Tools</h1>
+  <p>Simple, Fast & Free Online PDF Converter</p>
+</div>
+
+<!-- JPG TO PDF -->
+<section class="converter">
+  <div class="big-icon">🖼️</div>
+  <h2>JPG to PDF Converter</h2>
+  <div class="description">
+    Convert your images into a professional PDF document.
+  </div>
+
+  <div class="upload-area">
+    <div class="upload-icon">☁️</div>
+    <div class="upload-title">Upload Your Images</div>
+    <p>Choose JPG or JPEG images from your device</p>
+    <label class="choose" for="nnkImageFiles">Choose Files</label>
+    <input type="file" id="nnkImageFiles"
+      accept="image/jpeg,.jpg,.jpeg" multiple>
+  </div>
+
+  <div class="file-name" id="nnkImageName">
+    No images selected
+  </div>
+  <div class="preview" id="nnkImagePreview"></div>
+
+  <button class="action convert" id="nnkPdfBtn">
+    Convert to PDF
+  </button>
+  <button class="action download" id="nnkPdfDownload" disabled>
+    ↓ Download PDF
+  </button>
+
+  <div class="status" id="nnkImageStatus">
+    Upload your images to get started.
+  </div>
+</section>
+
+<!-- PDF TO WORD -->
+<section class="converter">
+  <div class="big-icon">📄</div>
+  <h2>PDF to Word Converter</h2>
+  <div class="description">
+    Convert your PDF document into an editable Word file.
+  </div>
+
+  <div class="upload-area">
+    <div class="upload-icon">☁️</div>
+    <div class="upload-title">Upload Your PDF</div>
+    <p>Select your PDF document from your device</p>
+    <label class="choose" for="nnkPdfFile">Choose File</label>
+    <input type="file" id="nnkPdfFile"
+      accept=".pdf,application/pdf">
+  </div>
+
+  <div class="file-name" id="nnkPdfName">
+    No PDF selected
+  </div>
+
+  <button class="action convert" id="nnkWordBtn">
+    Convert to Word
+  </button>
+  <button class="action download" id="nnkWordDownload" disabled>
+    ↓ Download Word
+  </button>
+
+  <div class="status" id="nnkWordStatus">
+    Upload your PDF to get started.
+  </div>
+</section>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://unpkg.com/docx@8.5.0/build/index.umd.js"></script>
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+
+<script>
+(function(){
+  const $ = id => document.getElementById(id);
+  const imageInput = $("nnkImageFiles");
+  const pdfInput = $("nnkPdfFile");
+
+  let pdfBlob = null;
+  let wordBlob = null;
+  let previewUrls = [];
+
+  function clearPreviews(){
+    previewUrls.forEach(url => URL.revokeObjectURL(url));
+    previewUrls = [];
+    $("nnkImagePreview").innerHTML = "";
+  }
+
+  imageInput.addEventListener("change",function(){
+    clearPreviews();
+    pdfBlob = null;
+    $("nnkPdfDownload").disabled = true;
+
+    const files = Array.from(this.files || []);
+    $("nnkImageName").textContent =
+      files.length ? files.length + " image(s) selected" : "No images selected";
+
+    files.forEach(file=>{
+      if(file.type !== "image/jpeg") return;
+      const url = URL.createObjectURL(file);
+      previewUrls.push(url);
+      const img = document.createElement("img");
+      img.src = url;
+      img.alt = "Selected image preview";
+      $("nnkImagePreview").appendChild(img);
+    });
+    $("nnkImageStatus").textContent = "Ready to convert.";
+  });
+
+  pdfInput.addEventListener("change",function(){
+    wordBlob = null;
+    $("nnkWordDownload").disabled = true;
+    $("nnkPdfName").textContent =
+      this.files[0] ? this.files[0].name : "No PDF selected";
+    $("nnkWordStatus").textContent = "Ready to convert.";
+  });
+
+  $("nnkPdfBtn").addEventListener("click",async function(){
+    const files = Array.from(imageInput.files || []);
+    if(!files.length){
+      $("nnkImageStatus").textContent = "Please choose JPG images first.";
+      return;
+    }
+
+    this.disabled = true;
+    $("nnkPdfStatus");
+    $("nnkImageStatus").textContent = "Creating PDF...";
+
+    try{
+      const doc = await PDFLib.PDFDocument.create();
+
+      for(const file of files){
+        if(file.type !== "image/jpeg"){
+          throw new Error("Only JPG images are supported.");
+        }
+        const jpg = await doc.embedJpg(await file.arrayBuffer());
+        const page = doc.addPage([jpg.width,jpg.height]);
+        page.drawImage(jpg,{
+          x:0,y:0,width:jpg.width,height:jpg.height
+        });
+      }
+
+      pdfBlob = new Blob([await doc.save()],{
+        type:"application/pdf"
+      });
+      $("nnkPdfDownload").disabled = false;
+      $("nnkImageStatus").textContent =
+        "PDF created successfully! Click Download PDF.";
+
+    }catch(e){
+      $("nnkImageStatus").textContent = "Error: " + e.message;
+    }finally{
+      this.disabled = false;
+    }
+  });
+
+  $("nnkPdfDownload").addEventListener("click",function(){
+    if(pdfBlob) saveFile(pdfBlob,"NNK-Images.pdf");
+  });
+
+  $("nnkWordBtn").addEventListener("click",async function(){
+    const file = pdfInput.files[0];
+    if(!file){
+      $("nnkWordStatus").textContent = "Please choose a PDF file.";
+      return;
+    }
+
+    this.disabled = true;
+    $("nnkWordStatus").textContent = "Processing PDF...";
+
+    try{
+      pdfjsLib.GlobalWorkerOptions.workerSrc =
+      "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+
+      const pdf = await pdfjsLib.getDocument({
+        data:new Uint8Array(await file.arrayBuffer())
+      }).promise;
+
+      const paragraphs = [];
+
+      for(let i=1;i<=pdf.numPages;i++){
+        $("nnkWordStatus").textContent =
+          "Reading page "+i+" of "+pdf.numPages;
+
+        const page = await pdf.getPage(i);
+        const content = await page.getTextContent();
+        const text = content.items.map(x=>x.str).join(" ").trim();
+
+        if(text){
+          paragraphs.push(new docx.Paragraph({
+            children:[new docx.TextRun(text)]
+          }));
+        }
+      }
+
+      if(!paragraphs.length){
+        throw new Error("No selectable text found in this PDF.");
+      }
+
+      const doc = new docx.Document({
+        sections:[{children:paragraphs}]
+      });
+
+      wordBlob = await docx.Packer.toBlob(doc);
+      $("nnkWordDownload").disabled = false;
+      $("nnkWordStatus").textContent =
+        "Word file created! Click Download Word.";
+
+    }catch(e){
+      $("nnkWordStatus").textContent = "Error: "+e.message;
+    }finally{
+      this.disabled = false;
+    }
+  });
+
+  $("nnkWordDownload").addEventListener("click",function(){
+    if(wordBlob) saveFile(wordBlob,"NNK-Converted.docx");
+  });
+
+  function saveFile(blob,name){
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),30000);
+  }
+})();
+</script>
