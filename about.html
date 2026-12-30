@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>About Us - NNK PDF Tools</title>
+<title>About Us | NNK PDF Tools</title>
 
 <meta name="description" content="Learn about NNK PDF Tools, our founder, mission and free online document conversion services.">
 
@@ -14,53 +15,76 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #f4f7fc;
-    color: #172033;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #eaf2ff, #f8fbff);
+    color: #24324a;
     margin: 0;
     padding: 20px;
     line-height: 1.8;
 }
 
 main {
-    max-width: 850px;
-    margin: 30px auto;
-    background: white;
-    padding: 30px;
-    border-radius: 16px;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
-}
-
-h1, h2 {
-    color: #2563eb;
+    max-width: 900px;
+    margin: 25px auto;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(30, 64, 175, 0.10);
 }
 
 h1 {
     text-align: center;
-    font-size: 32px;
+    color: #1746a2;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 30px;
 }
 
 h2 {
-    margin-top: 30px;
-    font-size: 22px;
+    color: #1d4ed8;
+    font-size: 23px;
+    margin-top: 32px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #dbeafe;
 }
 
 p, li {
     font-size: 16px;
+    color: #475569;
 }
 
 ul {
     padding-left: 25px;
 }
 
-/* Founder Profile Section */
+li {
+    margin-bottom: 8px;
+}
+
+/* Intro Section */
+
+.intro {
+    background: #eff6ff;
+    padding: 20px;
+    border-left: 5px solid #2563eb;
+    border-radius: 10px;
+}
+
+/* Founder Profile */
 
 .founder {
     text-align: center;
-    padding: 25px 15px;
-    background: #f4f7fc;
-    border-radius: 14px;
-    margin-top: 15px;
+    padding: 30px 20px;
+    background: linear-gradient(145deg, #eff6ff, #ffffff);
+    border: 1px solid #dbeafe;
+    border-radius: 18px;
+    margin-top: 20px;
 }
 
 .founder img {
@@ -69,36 +93,45 @@ ul {
     height: 400px;
     object-fit: cover;
     object-position: center;
-    border-radius: 16px;
-    border: 4px solid #2563eb;
+    border-radius: 18px;
+    border: 5px solid #2563eb;
     display: block;
     margin: 0 auto 20px;
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.20);
 }
 
 .founder h3 {
-    color: #172033;
-    margin: 8px 0;
-    font-size: 24px;
+    color: #172554;
+    margin: 10px 0 5px;
+    font-size: 26px;
+}
+
+.founder .role {
+    color: #2563eb;
+    font-weight: bold;
 }
 
 .founder p {
-    margin: 5px 0;
+    margin: 6px 0;
 }
 
 /* Contact Section */
 
 .contact {
-    background: #f4f7fc;
-    padding: 18px;
-    border-radius: 12px;
+    background: #eff6ff;
+    border: 1px solid #dbeafe;
+    padding: 22px;
+    border-radius: 14px;
 }
 
 a {
     color: #2563eb;
     text-decoration: none;
+    font-weight: 600;
 }
 
 a:hover {
+    color: #1e40af;
     text-decoration: underline;
 }
 
@@ -108,13 +141,15 @@ a:hover {
     display: inline-block;
     background: #2563eb;
     color: white;
-    padding: 10px 22px;
-    border-radius: 8px;
+    padding: 11px 25px;
+    border-radius: 9px;
     margin-top: 20px;
+    transition: 0.3s;
 }
 
 .back-button:hover {
-    background: #1d4ed8;
+    background: #1e40af;
+    color: white;
     text-decoration: none;
 }
 
@@ -122,7 +157,9 @@ a:hover {
 
 footer {
     text-align: center;
-    margin-top: 30px;
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
     color: #64748b;
     font-size: 14px;
 }
@@ -130,13 +167,25 @@ footer {
 /* Mobile Responsive */
 
 @media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
     main {
         padding: 20px;
         margin: 10px auto;
     }
 
     h1 {
-        font-size: 27px;
+        font-size: 29px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .founder {
+        padding: 20px 12px;
     }
 
     .founder img {
@@ -153,17 +202,24 @@ footer {
 
 <h1>About Us</h1>
 
-<p>Welcome to <strong>NNK PDF Tools!</strong></p>
-
-<p>
-NNK PDF Tools is a free online document conversion website
-designed to make everyday file conversion simple,
-convenient and accessible for everyone.
+<p class="subtitle">
+Discover our mission, services and the person behind NNK PDF Tools.
 </p>
+
+<div class="intro">
+<p>
+Welcome to <strong>NNK PDF Tools!</strong>
+We are dedicated to making everyday document conversion
+simple, convenient and accessible for everyone.
+</p>
+</div>
 
 <h2>Our Services</h2>
 
-<p>We aim to provide simple and useful online document tools, including:</p>
+<p>
+NNK PDF Tools aims to provide simple and useful online
+document conversion services, including:
+</p>
 
 <ul>
 <li>JPG to PDF Converter</li>
@@ -200,15 +256,15 @@ document conversion needs.
 
 <div class="founder">
 
-<!-- YOUR PERSONAL PHOTO URL -->
 <img
-src="PASTE_YOUR_IMAGE_URL_HERE"
+src="https://res.cloudinary.com/twpgu1id/image/upload/f_auto/q_auto/20261230_101730.jpg"
 alt="Nasiruddin Khan - Founder of NNK PDF Tools"
+loading="lazy"
 >
 
 <h3>Nasiruddin Khan</h3>
 
-<p><strong>Founder of NNK PDF Tools</strong></p>
+<p class="role">Founder of NNK PDF Tools</p>
 
 <p>Based in India</p>
 
@@ -216,9 +272,9 @@ alt="Nasiruddin Khan - Founder of NNK PDF Tools"
 
 <p>
 My name is Nasiruddin Khan, and I am the founder
-of NNK PDF Tools. I created this website to provide
-convenient and accessible online document conversion
-tools for everyone.
+of NNK PDF Tools. I created this website with the goal
+of providing convenient and accessible online document
+conversion tools for everyone.
 </p>
 
 <h2>Contact Information</h2>
