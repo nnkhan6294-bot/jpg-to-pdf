@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact Us - NNK PDF Tools</title>
+
+<meta name="description" content="Contact Nasiruddin Khan, founder of NNK PDF Tools, for support, questions and feedback.">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #172033;
+}
+
+.contact-container {
+  max-width: 650px;
+  margin: 35px auto;
+  background: white;
+  padding: 30px 22px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 5px 25px rgba(0,0,0,.07);
+}
+
+h1 {
+  color: #2563eb;
+  font-size: 30px;
+}
+
+.profile-photo {
+  width: 155px;
+  height: 155px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #dbeafe;
+  margin: 20px auto;
+  display: block;
+}
+
+.name {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.role {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.info {
+  background: #f8fafc;
+  padding: 18px;
+  border-radius: 12px;
+  margin: 20px 0;
+  line-height: 2;
+  text-align: left;
+}
+
+.email-button {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 14px 25px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.email-button:hover {
+  background: #1d4ed8;
+}
+
+.home {
+  display: block;
+  margin-top: 25px;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.footer {
+  color: #64748b;
+  font-size: 13px;
+  margin-top: 25px;
+}
+
+@media(max-width:480px) {
+  .contact-container {
+    padding: 22px 16px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="contact-container">
+
+  <h1>Contact Us</h1>
+
+  <p>
+    We would love to hear from you!
+    Contact us for questions, suggestions, feedback
+    or technical support.
+  </p>
+
+  <!-- YOUR PROFILE PHOTO -->
+  <img
+    src="profile.jpg"
+    alt="Nasiruddin Khan"
+    class="profile-photo"
+  >
+
+  <div class="name">Nasiruddin Khan</div>
+
+  <div class="role">
+    Founder of NNK PDF Tools
+  </div>
+
+  <div class="info">
+
+    <strong>Founder:</strong> Nasiruddin Khan<br>
+
+    <strong>Website:</strong> NNK PDF Tools<br>
+
+    <strong>Country:</strong> India<br>
+
+    <strong>Email:</strong>
+    <a href="mailto:nnkhan6294@gmail.com">
+      nnkhan6294@gmail.com
+    </a>
+
+  </div>
+
+  <h2>Get in Touch</h2>
+
+  <p>
+    If you have any questions about our JPG to PDF
+    or PDF to Word converter, please send us an email.
+  </p>
+
+  <a
+    class="email-button"
+    href="mailto:nnkhan6294@gmail.com?subject=NNK%20PDF%20Tools%20Support"
+  >
+    ✉ Contact Me
+  </a>
+
+  <a class="home" href="index.html">
+    ← Back to Home
+  </a>
+
+  <div class="footer">
+    © 2026 NNK PDF Tools. All Rights Reserved.
+  </div>
+
+</div>
+
+</body>
+</html>
